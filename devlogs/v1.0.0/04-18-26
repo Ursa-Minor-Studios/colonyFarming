@@ -1,0 +1,1 @@
+Maybe instead of snapping the tile to a fixed 32x32 grid, I need to find the position of each tile and snap it at is current position, I don't know.
