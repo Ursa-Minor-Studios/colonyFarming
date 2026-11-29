@@ -1,0 +1,3 @@
+Figured out grid snapping, where instead of placing on the screen wherever, it actually snaps to a grid. However, it won't place in the grid you want it to unless the node **perfectly** aligns with the grid which isn't great, because it will be an issue where people will misplace these crops.
+
+Also I scaled down the game slightly to make it less complex because I wasn't sure if I could work on the game as I originally planned it, overall I'm pretty new to game development so I need to scale down a little bit.
